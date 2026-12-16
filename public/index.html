@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Book Exchange · Family book exchange</title>
+    <meta name="theme-color" content="#f8faf8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Book Exchange" />
+    <link rel="icon" href="/art/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/art/home-180.png" sizes="180x180" />
+    <link rel="manifest" href="/app.webmanifest" />
+    <link rel="stylesheet" href="/style.css?v=family-bottom-nav-1" />
+    <link rel="stylesheet" href="/install.css?v=home-1" />
+    <script defer src="/install.js?v=home-1"></script>
+    <script defer src="/covers.js"></script>
+    <script defer src="/photos.js"></script>
+    <script defer src="/pilot.js?v=family-bottom-nav-1"></script>
+  </head>
+  <body>
+    <a href="#work" class="skip">Skip to books</a>
+    <header class="kidtop">
+      <div class="shell kidhead">
+        <div class="kidlogo">
+          <picture
+            ><source media="(max-width:400px)" srcset="/art/icon.svg" />
+            <img src="/art/title.svg" alt="Book Exchange"
+          /></picture>
+        </div>
+        <nav id="menu" aria-label="Family menu"></nav>
+      </div>
+    </header>
+    <div class="shell install-entry" id="install-entry" hidden>
+      <button type="button" id="get-app" aria-haspopup="dialog" aria-controls="install-guide">
+        Get the app
+      </button>
+    </div>
+    <main class="shell kidmain">
+      <section class="kidhero">
+        <div>
+          <p class="kidtag">FOR CHILDREN</p>
+          <h1>Trade books</h1>
+          <p>Peek at a cover. Pick a story you’d like to read.</p>
+        </div>
+        <div class="hero-brand">
+          <img class="trail" alt="" src="/art/accent.svg" /><img
+            class="peek-mascot"
+            alt=""
+            src="/art/book.svg"
+          />
+        </div>
+      </section>
+      <p id="notice" role="status"></p>
+      <section id="work" tabindex="-1"></section>
+      <footer class="kidfooter">
+        <p class="footer-tag">Peek. Pick. Trade.</p>
+        <noscript>
+          <p>To add Book Exchange to your Home Screen, open this page in Safari on iPhone or Chrome on Android, then look for Add to Home Screen in the browser menu.</p>
+        </noscript>
+        <details>
+          <summary>Family privacy</summary>
+          <p>
+            Use a family alias. Keep children’s names, school details and faces
+            out of titles and photos. Members of your grade can see listed
+            books, condition details and photos. The organiser can see private
+            reports and exchange records. Photo location metadata is removed.
+          </p>
+          <p>
+            Ask the organiser for help in person. A grown-up can remove a
+            listing or delete the family account from Book exchange. Recovery
+            copies may retain deleted records temporarily.
+          </p>
+        </details>
+      </footer>
+    </main>
+    <dialog id="install-guide" aria-labelledby="install-title" aria-describedby="install-intro">
+      <h2 id="install-title">Add Book Exchange to your phone</h2>
+      <p id="install-intro">Open it next time from the blue book icon on your Home Screen.</p>
+      <ol id="install-steps"></ol>
+      <p class="install-note">You’ll still need an internet connection.</p>
+      <form method="dialog">
+        <button type="submit" id="close-install">Done</button>
+      </form>
+    </dialog>
+    <nav id="mobile-nav" aria-label="Book Exchange navigation" hidden></nav>
+    <dialog id="approval">
+      <form method="post" id="confirm">
+        <h2>Grown-up approval</h2>
+        <p id="actionTitle"></p>
+        <fieldset id="handoffChecks" hidden disabled>
+          <legend>Confirm the supervised handoff</legend>
+          <label
+            ><input type="checkbox" name="adultsPresent" required /> Both adults
+            are here.</label
+          ><label
+            ><input type="checkbox" name="conditionMatches" required /> Both
+            books match the conditions the families reviewed.</label
+          ><label
+            ><input type="checkbox" name="permanent" required /> Both adults
+            agree the exchange is permanent.</label
+          >
+        </fieldset>
+        <label
+          >Adult password
+          <input
+            type="password"
+            name="password"
+            required
+            aria-describedby="confirm-status"
+            autocomplete="current-password"
+        /></label>
+        <p id="confirm-status" role="status" aria-live="polite"></p>
+        <div class="actions">
+          <button id="confirm-submit">Confirm</button
+          ><button type="button" id="close" class="quiet">Go back</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="photo-view">
+      <h2 id="photo-caption"></h2>
+      <img id="photo-large" alt="" />
+      <form method="dialog"><button>Back to books</button></form>
+    </dialog>
+  </body>
+</html>

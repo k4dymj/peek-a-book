@@ -1,0 +1,23 @@
+{
+  "name": "peek-a-book-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An invitation-only, self-hosted family book exchange",
+  "license": "AGPL-3.0-only",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24.15 <25"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test test/http.test.mjs test/photos.test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "iron-session": "9.1.1"
+  },
+  "devDependencies": {
+    "jpeg-js": "0.4.4",
+    "jsdom": "31.3.0"
+  }
+}

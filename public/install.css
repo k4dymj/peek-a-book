@@ -1,0 +1,37 @@
+.install-entry {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-block: .4rem .1rem;
+}
+.install-entry button {
+  min-height: 44px;
+  padding: .4rem .7rem;
+  color: #25465c;
+  background: #fffdfa;
+  border-color: #25465c;
+  border-radius: 12px;
+  font-size: .95rem;
+}
+#install-guide {
+  width: min(32rem, calc(100% - 2rem));
+  max-width: none;
+  max-height: min(90vh, calc(100% - 2rem));
+  max-height: min(90dvh, calc(100% - 2rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
+  margin: auto;
+  padding: 1rem;
+  border: 1px solid #778d93;
+  border-radius: 18px;
+  color: #172d37;
+  background: #fffdfa;
+}
+#install-guide::backdrop { background: rgb(26 19 41 / 55%); }
+#install-guide h2 { margin: 0 0 .55rem; font-size: clamp(1.35rem, 7vw, 1.9rem); }
+#install-guide p, #install-guide ol { font-size: 1rem; }
+#install-guide ol { padding-inline-start: 1.5rem; margin: .85rem 0; }
+#install-guide li { margin: .45rem 0; padding-inline-start: .15rem; }
+#install-guide .install-note { color: #54465e; }
+#close-install { width: 100%; min-height: 48px; margin-top: .65rem; }
+@media (display-mode: standalone), (display-mode: fullscreen) {
+  .install-entry { display: none; }
+}
